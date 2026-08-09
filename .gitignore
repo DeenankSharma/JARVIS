@@ -1,0 +1,5 @@
+.venv/
+*.env
+*.tmp_lc_check/
+__pycache__/
+
